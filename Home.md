@@ -4,3 +4,5 @@ Welcome to the Daily_Progress wiki!
 ![image](https://github.com/user-attachments/assets/deea720c-988a-47ef-a454-bc0bfe66cb7e)
 2)
 ![image](https://github.com/user-attachments/assets/da1c923c-64f5-4987-8d95-a0d70c967bf1)
+3)
+![image](https://github.com/user-attachments/assets/d1b1cc18-7ead-4f47-ba83-42ae9f693433)
