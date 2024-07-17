@@ -10,3 +10,7 @@ Welcome to the Daily_Progress wiki!
 ![image](https://github.com/user-attachments/assets/11b2b735-7ea2-4389-826e-779047d9e671)
 5)
 ![image](https://github.com/user-attachments/assets/03e1396f-b697-412a-8bbd-81143cb26ea9)
+
+## 17/07/2024
+1)
+![image](https://github.com/user-attachments/assets/879c0307-7fec-44b0-be6d-93d02854a3ab)
