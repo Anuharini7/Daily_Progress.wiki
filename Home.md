@@ -24,4 +24,5 @@ Welcome to the Daily_Progress wiki!
 ![image](https://github.com/user-attachments/assets/cb683b75-690d-42a1-887e-21ebf0284e06)
 6)
 ![image](https://github.com/user-attachments/assets/a7492b6c-5b28-4930-ab0b-ef4c062a1260)
-
+7)
+![image](https://github.com/user-attachments/assets/12370349-a480-46c1-912a-5b01073516a8)
