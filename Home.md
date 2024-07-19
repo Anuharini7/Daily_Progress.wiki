@@ -70,3 +70,5 @@ Welcome to the Daily_Progress wiki!
 ## 19/07/2024
 1)
 ![image](https://github.com/user-attachments/assets/09fb9709-b4fb-443c-98ab-a19576a04b34)
+2)
+![image](https://github.com/user-attachments/assets/36545af4-c466-4a61-9132-186a96d32bd0)
