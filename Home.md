@@ -90,3 +90,5 @@ Welcome to the Daily_Progress wiki!
 ![image](https://github.com/user-attachments/assets/705d726f-ef53-42b5-8235-08d2ab657a43)
 6)
 ![image](https://github.com/user-attachments/assets/04f9cf56-08e1-4179-9b5b-0241d88532b0)
+7)
+![image](https://github.com/user-attachments/assets/6ffa2b97-f3fe-40d3-bf49-5fe7ec469169)
